@@ -156,8 +156,8 @@
 @layer utilities {
   .grid-bg {
     background-image:
-      linear-gradient(to right, oklch(1 0 0 / 0.04) 1px, transparent 1px),
-      linear-gradient(to bottom, oklch(1 0 0 / 0.04) 1px, transparent 1px);
+      linear-gradient(to right, oklch(0.2 0.02 240 / 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, oklch(0.2 0.02 240 / 0.06) 1px, transparent 1px);
     background-size: 56px 56px;
     mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
   }
